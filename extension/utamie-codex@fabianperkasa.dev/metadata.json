@@ -1,0 +1,8 @@
+{
+  "uuid": "utamie-codex@fabianperkasa.dev",
+  "name": "Utamie Codex",
+  "description": "Shows Codex session and weekly limit remaining in the GNOME top bar.",
+  "shell-version": ["49"],
+  "session-modes": ["user", "unlock-dialog"],
+  "url": "https://github.com/FabianTrafada/utamie"
+}
