@@ -9,6 +9,7 @@ ZIP_PATH="$OUT_DIR/utamie-codex@fabianperkasa.dev.shell-extension.zip"
 
 gnome-extensions pack --force \
   --out-dir "$OUT_DIR" \
+  --extra-source "$SCRIPT_DIR/../LICENSE" \
   --extra-source "$SOURCE_DIR/agent-alert.sh" \
   --extra-source "$SOURCE_DIR/alerts.js" \
   --extra-source "$SOURCE_DIR/attention.js" \

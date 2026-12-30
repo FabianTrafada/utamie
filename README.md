@@ -17,20 +17,22 @@ Utamie puts your Codex and Claude limits in the GNOME top bar, and tells you whe
 
 ## Install
 
-You need GNOME Shell 49 and the `zip` command. It is made and used on Fedora 43. Other GNOME versions are not tested.
+You need GNOME Shell 49. Utamie is made and used on Fedora 43. Other GNOME versions are not tested.
 
-```sh
-git clone https://github.com/FabianTrafada/utamie.git
-cd utamie
-sh extension/pack.sh
-gnome-extensions install --force /tmp/utamie-codex@fabianperkasa.dev.shell-extension.zip
-```
+1. Download and install the [latest release](https://github.com/FabianTrafada/utamie/releases/latest):
 
-Log out and back in, then turn it on:
+   ```sh
+   curl -fL -o /tmp/utamie.zip https://github.com/FabianTrafada/utamie/releases/latest/download/utamie.zip && gnome-extensions install --force /tmp/utamie.zip
+   ```
 
-```sh
-gnome-extensions enable utamie-codex@fabianperkasa.dev
-```
+2. Log out and back in.
+3. Turn it on:
+
+   ```sh
+   gnome-extensions enable utamie-codex@fabianperkasa.dev
+   ```
+
+Utamie does not update itself. To update, do steps 1 and 2 again.
 
 Click the icon in the top bar and choose **Log in** to connect Codex. Claude limits appear on their own when Claude Code is signed in.
 
@@ -51,11 +53,17 @@ The limits come from an address that OpenAI has not documented, and Claude's fro
 | `extension/` | The GNOME Shell extension. This is the main part. [Its README](extension/utamie-codex@fabianperkasa.dev/README.md) explains every feature. |
 | `src/`, `tests/` | An older desktop app in Rust with GTK 4. It shows the limits of one Codex account and is not needed for the extension. |
 
-Run the extension's tests from the main folder:
+To build the extension yourself, you also need the `zip` command:
 
 ```sh
+git clone https://github.com/FabianTrafada/utamie.git
+cd utamie
 for t in extension/*/tests/*.test.js; do gjs -m "$t"; done
+sh extension/pack.sh
+gnome-extensions install --force /tmp/utamie-codex@fabianperkasa.dev.shell-extension.zip
 ```
+
+Most of the code was written with AI (Claude Code).
 
 ## License
 
