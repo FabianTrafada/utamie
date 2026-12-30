@@ -2,9 +2,13 @@
 
 Utamie puts your Codex and Claude limits in the GNOME top bar, and tells you when a coding agent needs you.
 
-![The Utamie card open under the GNOME top bar, with three Codex accounts](docs/screenshots/desktop.png)
+![The Utamie card: limits of two Codex accounts and one Claude account, a permission alert, agents at work, and the alert switches](docs/screenshots/card.png)
 
-*An early version of the card. The newer parts, such as Claude limits and agent alerts, are not in this picture.*
+Click an account to see more about it:
+
+![The card of one account: charts of both limits, cost and tokens of the last 30 days, and the top three models](docs/screenshots/account.png)
+
+*The accounts and numbers are made up. The top bar uses the MacTahoe theme.*
 
 ## What it does
 
